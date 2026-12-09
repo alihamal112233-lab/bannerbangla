@@ -27,7 +27,7 @@ header.top { position:sticky; top:0; z-index:40; backdrop-filter:saturate(1.2) b
 .toplinks a { font-size:13px; padding:8px 11px; border-radius:9px; color:var(--muted); }
 .toplinks a:hover { background:var(--panel); color:var(--ink); }
 .toplinks .cta { background:var(--red); color:#fff; font-weight:600; }
-.hero { padding:44px 0 10px; }
+.hero { background: linear-gradient(135deg, var(--bg) 0%, var(--panel) 100%); padding-top: 50px; padding:44px 0 10px; }
 .eyebrow { display:inline-flex; align-items:center; gap:7px; font-size:12px; font-weight:600; color:var(--red); background:#fff0f1; border:1px solid #ffd9dc; padding:5px 10px; border-radius:999px; }
 h1 { font-size:clamp(30px,5vw,52px); line-height:1.15; letter-spacing:-.02em; margin:14px 0 10px; }
 h1 em { font-style:normal; color:var(--red); }
@@ -65,7 +65,7 @@ footer a { color:var(--ink); text-decoration:underline; text-underline-offset:3p
 @media (max-width:820px) {
   .toplinks { display:none; }
   .search kbd { display:none; }
-  .hero { padding-top:30px; }
+  .hero { background: linear-gradient(135deg, var(--bg) 0%, var(--panel) 100%); padding-top: 50px; padding-top:30px; }
   .grid { grid-template-columns:1fr; }
 }
 @media (prefers-color-scheme: dark) {
@@ -110,7 +110,35 @@ footer a { color:var(--ink); text-decoration:underline; text-underline-offset:3p
       <li><b>27</b><span>অ্যাপ</span></li>
       <li><b>28</b><span>স্যাম্পল ও কালেকশন</span></li>
     </ul>
-    <div class="chips" id="chips"><button class="chip on" data-f="all" type="button">সব <b>415</b></button><button class="chip" data-f="home" type="button" style="--c:#ef4444"><span class="cdot"></span>হোম <b>1</b></button><button class="chip" data-f="design" type="button" style="--c:#f97316"><span class="cdot"></span>ডিজাইন টুল <b>202</b></button><button class="chip" data-f="tools" type="button" style="--c:#10b981"><span class="cdot"></span>টুলস <b>124</b></button><button class="chip" data-f="apps" type="button" style="--c:#3b82f6"><span class="cdot"></span>অ্যাপ <b>27</b></button><button class="chip" data-f="samples" type="button" style="--c:#8b5cf6"><span class="cdot"></span>স্যাম্পল <b>20</b></button><button class="chip" data-f="collections" type="button" style="--c:#ec4899"><span class="cdot"></span>কালেকশন <b>8</b></button><button class="chip" data-f="account" type="button" style="--c:#64748b"><span class="cdot"></span>অ্যাকাউন্ট <b>20</b></button><button class="chip" data-f="pricing" type="button" style="--c:#eab308"><span class="cdot"></span>প্রাইসিং <b>6</b></button><button class="chip" data-f="other" type="button" style="--c:#94a3b8"><span class="cdot"></span>অন্যান্য <b>7</b></button></div>
+    <div class="chips" id="chips"><button class="chip on" data-f="all" type="button">সব <b>415</b></button><button class="chip" data-f="home" type="button" style="--c:#ef4444"><span class="cdot"></span>হোম <b>1</b></button><button class="chip" data-f="design" type="button" style="--c:#f97316"><span class="cdot"></span>ডিজাইন টুল <b>202</b></button><button class="chip" data-f="tools" type="button" style="--c:#10b981"><span class="cdot"></span>টুলস <b>124</b></button><button class="chip" data-f="apps" type="button" style="--c:#3b82f6"><span class="cdot"></span>অ্যাপ <b>27</b></button><button class="chip" data-f="samples" type="button" style="--c:#8b5cf6"><span class="cdot"></span>স্যাম্পল <b>20</b></button><button class="chip" data-f="collections" type="button" style="--c:#ec4899"><span class="cdot"></span>কালেকশন <b>8</b></button><button class="chip" data-f="account" type="button" style="--c:#64748b"><span class="cdot"></span>অ্যাকাউন্ট <b>20</b></button><button class="chip" data-f="pricing" type="button" style="--c:#eab308"><span class="cdot"></span>প্রাইসিং <b>6</b></button><button class="chip" data-f="other" type="button" style="--c:#94a3b8"><span class="cdot"></span>অন্যান্য <b>7</b></button></div><section class="reg-section" style="background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:22px 0 10px; margin:20px 0; box-shadow:var(--shadow);">
+<div class="wrap" style="max-width:600px; margin-inline:auto;">
+<h2 style="color:var(--red); text-align:center; margin-top:0; margin-bottom:18px;">নিবন্ধন করুন</h2>
+<form style="display:flex; flex-direction.column; gap:12px;" action="https://formspree.io/f/your-form-endpoint" method="POST" style="gap:12px;">
+<div style="display:flex; gap:12px; flex-wrap:wrap;">
+<input name="name" type="text" placeholder="পূর্ণ নাম" required style="flex:1; padding:10px; border:1px solid var(--line); border-radius:9px; font-family:inherit;"/>
+<input name="email" type="email" placeholder="ইমেইল" required style="flex:1; padding:10px; border:1px solid var(--line); border-radius:9px; font-family:inherit;"/>
+</div>
+<button type="submit" style="background:var(--red); color:#fff; border:0; border-radius:9px; padding:12px; font:inherit; font-weight:600; cursor:pointer; width:100%;">
+টান নিবন্ধন
+</button>
+<p style="color:var(--muted); font-size:12px; text-align:center; margin-top:8px;">
+এমিডিয়া নিবন্ধন নয়, আপনার ডেটা GitHub repository-এ save হবে।
+</p>
+</form></div></section><section class="reg-section" style="background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:22px 0 10px; margin:20px 0; box-shadow:var(--shadow);">
+<div class="wrap" style="max-width:600px; margin-inline:auto;">
+<h2 style="color:var(--red); text-align:center; margin-top:0; margin-bottom:18px;">নিবন্ধন করুন</h2>
+<form style="display:flex; flex-direction.column; gap:12px;" action="https://formspree.io/f/your-form-endpoint" method="POST" style="gap:12px;">
+<div style="display:flex; gap:12px; flex-wrap:wrap;">
+<input name="name" type="text" placeholder="পূর্ণ نام" required style="flex:1; padding:10px; border:1px solid var(--line); border-radius:9px; font-family:inherit;"/>
+<input name="email" type="email" placeholder="ইমেইল" required style="flex:1; padding:10px; border:1px solid var(--line); border-radius:9px; font-family:inherit;"/>
+</div>
+<button type="submit" style="background:var(--red); color:#fff; border:0; border-radius:9px; padding:12px; font:inherit; font-weight:600; cursor:pointer; width:100%;">
+টান নিবন্ধন
+</button>
+<p style="color:var(--muted; font-size:12px; text-align:center; margin-top:8px;">
+এমিডিয়া নিবন্ধন নয়, আপনার ডেটা GitHub repository-এ save হবে।
+</p>
+</form></div></section>
   </div>
 
   <div id="results"><section class="group" id="g-home" data-g="home">
