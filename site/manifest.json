@@ -1,0 +1,10 @@
+{
+  "name": "ব্যানার বাংলা",
+  "short_name": "ব্যানার বাংলা",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "lang": "bn",
+  "description": "ব্যানার, টেমপ্লেট, ডিজাইন টুল ও হিসাব — সব এক প্ল্যাটফর্মে।"
+}
